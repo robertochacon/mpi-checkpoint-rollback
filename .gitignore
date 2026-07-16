@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Artefactos de compilacion MPI
+checkpoint_mpi
+mpi-checkpoint-pkg/checkpoint_mpi
+
+# Checkpoints residuales generados en tiempo de ejecucion
+checkpoint_rank_*.dat
+mpi-checkpoint-pkg/checkpoint_rank_*.dat
+
+# Objetos y binarios
+*.o
+*.out
